@@ -1,0 +1,14 @@
+/Users/semihkartal/Desktop/denemler/erisim/bin/Debug/net10.0/erisim
+/Users/semihkartal/Desktop/denemler/erisim/bin/Debug/net10.0/erisim.deps.json
+/Users/semihkartal/Desktop/denemler/erisim/bin/Debug/net10.0/erisim.runtimeconfig.json
+/Users/semihkartal/Desktop/denemler/erisim/bin/Debug/net10.0/erisim.dll
+/Users/semihkartal/Desktop/denemler/erisim/bin/Debug/net10.0/erisim.pdb
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/erisim.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/erisim.AssemblyInfoInputs.cache
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/erisim.AssemblyInfo.cs
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/erisim.csproj.CoreCompileInputs.cache
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/erisim.dll
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/refint/erisim.dll
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/erisim.pdb
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/erisim.genruntimeconfig.cache
+/Users/semihkartal/Desktop/denemler/erisim/obj/Debug/net10.0/ref/erisim.dll
